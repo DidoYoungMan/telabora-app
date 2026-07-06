@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;
+    --foreground: 240 6% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 6% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 6% 10%;
+
+    --primary: 38 92% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 6% 10%;
+
+    --muted: 40 10% 94%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 90%;
+    --input: 220 13% 90%;
+    --ring: 38 92% 50%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 240 6% 12%;
+    --sidebar-foreground: 240 5% 85%;
+    --sidebar-primary: 38 92% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 5% 18%;
+    --sidebar-accent-foreground: 240 5% 90%;
+    --sidebar-border: 240 5% 20%;
+    --sidebar-ring: 38 92% 50%;
+    --sidebar-muted: 240 4% 46%;
+
+    /* Custom tokens */
+    --status-confirmed: 142 71% 45%;
+    --status-pending: 38 92% 50%;
+    --status-rejected: 0 72% 51%;
+    --surface-elevated: 0 0% 100%;
+    --amber-glow: 38 92% 50%;
+
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  }
+
+  .dark {
+    --background: 240 6% 7%;
+    --foreground: 240 5% 90%;
+    --card: 240 6% 10%;
+    --card-foreground: 240 5% 90%;
+    --popover: 240 6% 10%;
+    --popover-foreground: 240 5% 90%;
+    --primary: 38 92% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 5% 18%;
+    --secondary-foreground: 240 5% 90%;
+    --muted: 240 5% 18%;
+    --muted-foreground: 240 4% 55%;
+    --accent: 240 5% 18%;
+    --accent-foreground: 240 5% 90%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 240 5% 20%;
+    --input: 240 5% 20%;
+    --ring: 38 92% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .font-mono-data {
+    font-family: 'Geist Mono', 'SF Mono', 'Fira Code', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
